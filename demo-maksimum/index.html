@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Техцентр Максимум, автосервис в Митино (демо)</title>
+<meta name="description" content="Демо-версия сайта автосервиса «Техцентр Максимум»: ремонт, замена масла, шиномонтаж, кондиционер и мойка. 1-й Митинский переулок, 25.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<p class="demo">Демо-версия сайта, которую <a href="https://t.me/DaMaS0N">_Damason_</a> сделал как предложение автосервису. Не официальный сайт.</p>
+
+<nav class="nav container" aria-label="Главное меню">
+  <a class="nav__mark" href="#top">Техцентр Максимум</a>
+  <div class="nav__links">
+    <a href="#services">Услуги</a>
+    <a href="#hours">Часы</a>
+    <a class="btn btn--ink" href="tel:+79036191616">Позвонить</a>
+  </div>
+</nav>
+
+<main id="top">
+  <header class="hero container">
+    <div class="hero__text">
+      <h1>Автосервис в Митино без выходных</h1>
+      <div class="actions">
+        <a class="btn btn--ink" href="tel:+79036191616">Позвонить и записаться</a>
+        <a class="btn btn--quiet" href="#visit">Как проехать</a>
+      </div>
+    </div>
+    <figure class="well" aria-label="Режим работы">
+      <p class="pill" data-open>Каждый день, включая выходные</p>
+      <p class="big">с 8 до 22</p>
+    </figure>
+  </header>
+
+  <section class="section container" id="services" aria-labelledby="services-h">
+    <div class="section__head">
+      <h2 id="services-h">Что делаем</h2>
+      <label class="filter">
+        <span>Найти услугу</span>
+        <input type="search" placeholder="например, шины" data-filter autocomplete="off">
+      </label>
+    </div>
+    <ul class="shelf" data-shelf>
+      <li><h3>Ремонт и диагностика</h3><p>Ходовая, тормоза, электрика, поиск неисправностей.</p></li>
+      <li><h3>Замена масла</h3><p>Масло и фильтры по регламенту вашей машины.</p></li>
+      <li><h3>Шиномонтаж</h3><p>Сезонная смена колёс, ремонт шин и проколов.</p></li>
+      <li><h3>Ремонт двигателя</h3><p>От замены ремня до капитального восстановления.</p></li>
+      <li><h3>Автокондиционер</h3><p>Заправка, поиск утечек, ремонт системы.</p></li>
+      <li><h3>Мойка</h3><p>Мойка кузова, пока вы ждёте ремонт или отдельно.</p></li>
+      <li><h3>Тонировка стёкол</h3><p>Тонировка в рамках, разрешённых законом.</p></li>
+      <li><h3>Тюнинг</h3><p>Доработки по вашему запросу, обсудим по телефону.</p></li>
+    </ul>
+    <p class="empty" data-empty hidden>Такой услуги в списке нет. Позвоните, скорее всего, сделаем: <a class="link" href="tel:+79036191616">+7 903 619-16-16</a></p>
+  </section>
+
+  <section class="section container" aria-labelledby="steps-h">
+    <h2 id="steps-h">Как записаться</h2>
+    <ol class="steps">
+      <li><span>1</span><h3>Позвоните</h3><p>Расскажите, что с машиной, и договоримся о времени.</p></li>
+      <li><span>2</span><h3>Приезжайте</h3><p>1-й Митинский переулок, 25, первый этаж.</p></li>
+      <li><span>3</span><h3>Заберите машину</h3><p>Приезжайте, когда машина будет готова.</p></li>
+    </ol>
+  </section>
+
+  <section class="section container" id="hours" aria-labelledby="hours-h">
+    <h2 id="hours-h">Ближайшие дни</h2>
+    <table class="rota">
+      <thead><tr><th scope="col">День</th><th scope="col">Часы</th></tr></thead>
+      <tbody data-rota>
+        <tr><th scope="row">Каждый день</th><td>с 8:00 до 22:00</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="band" id="visit" aria-labelledby="visit-h">
+    <div class="container visit">
+      <div>
+        <h2 id="visit-h">Как нас найти</h2>
+        <p class="lead">Москва, 1-й Митинский переулок, 25, первый этаж</p>
+      </div>
+      <div class="visit__contacts">
+        <p><a href="tel:+79036191616">+7 903 619-16-16</a></p>
+        <p><a href="tel:+79031592233">+7 903 159-22-33</a></p>
+        <p><a class="link" href="https://yandex.ru/maps/org/maksimum/1325638152/">Открыть на Яндекс Картах</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot container">
+  <span>Техцентр Максимум, 1-й Митинский пер., 25</span>
+  <span>Демо-сайт: <a class="link" href="https://t.me/DaMaS0N">_Damason_</a></span>
+</footer>
+
+<script>
+(() => {
+  // Москва живёт по UTC+3 круглый год
+  const OPEN = 8, CLOSE = 22, DAYS = ['Воскресенье', 'Понедельник', 'Вторник', 'Среда', 'Четверг', 'Пятница', 'Суббота'];
+  const msk = (ms) => new Date(ms + 3 * 3600e3);
+  const now = msk(Date.now()), h = now.getUTCHours() + now.getUTCMinutes() / 60;
+  const open = h >= OPEN && h < CLOSE;
+  const pill = document.querySelector('[data-open]');
+  pill.textContent = open ? `Открыто сейчас, до ${CLOSE}:00` : `Сейчас закрыто, откроемся в ${OPEN}:00`;
+  pill.classList.toggle('pill--in', open);
+  const rows = [];
+  for (let i = 0; i < 7; i++) {
+    const d = msk(Date.now() + i * 86400e3);
+    const label = i === 0 ? 'Сегодня' : i === 1 ? 'Завтра' : DAYS[d.getUTCDay()];
+    rows.push(`<tr${i === 0 ? ' class="is-today"' : ''}><th scope="row">${label}, ${d.getUTCDate()}.${String(d.getUTCMonth() + 1).padStart(2, '0')}</th><td>с 8:00 до 22:00</td></tr>`);
+  }
+  document.querySelector('[data-rota]').innerHTML = rows.join('');
+
+  const input = document.querySelector('[data-filter]'), items = [...document.querySelectorAll('[data-shelf] li')], empty = document.querySelector('[data-empty]');
+  input.addEventListener('input', () => {
+    const q = input.value.trim().toLowerCase();
+    let shown = 0;
+    items.forEach((li) => { const on = !q || li.textContent.toLowerCase().includes(q); li.hidden = !on; shown += on; });
+    empty.hidden = shown > 0;
+  });
+})();
+</script>
+</body>
+</html>
