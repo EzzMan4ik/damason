@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Атмосфера, салон-студия красоты в Митино (демо)</title>
+<meta name="description" content="Демо-версия сайта салона-студии «Атмосфера» на Митинской, 10: стрижки, окрашивание, маникюр, брови и ресницы. Ежедневно с 10 до 21.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@300;400&family=Golos+Text:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<p class="demo">Это демо-версия сайта, сделанная <a href="../">_Damason_</a> как предложение салону. Не официальный сайт.</p>
+
+<nav class="nav container" aria-label="Главное меню">
+  <a class="nav__mark" href="#top">Атмосфера</a>
+  <div class="nav__links">
+    <a href="#price">Цены</a>
+    <a href="#visit">Адрес</a>
+    <a class="btn" href="tel:+79160017010">Позвонить</a>
+  </div>
+</nav>
+
+<main id="top">
+  <header class="hero container">
+    <div class="hero__text">
+      <h1>Салон-студия красоты у метро Митино</h1>
+      <p class="lead">Стрижки, окрашивание, ногти, брови и ресницы. Каждый день с 10 до 21.</p>
+      <div class="actions">
+        <a class="btn" href="tel:+79160017010">Записаться по телефону</a>
+        <a class="link" href="#visit">Как добраться</a>
+      </div>
+    </div>
+
+    <div class="rail" data-rail>
+      <div class="rail__tabs" role="tablist" aria-label="Услуги салона">
+        <button role="tab" id="s1" aria-controls="d1" aria-selected="true" style="--stain: var(--stain-3)"><span>Стрижки</span></button>
+        <button role="tab" id="s2" aria-controls="d2" aria-selected="false" tabindex="-1" style="--stain: var(--stain-1)"><span>Окрашивание</span></button>
+        <button role="tab" id="s3" aria-controls="d3" aria-selected="false" tabindex="-1" style="--stain: var(--stain-2)"><span>Уход и наращивание</span></button>
+        <button role="tab" id="s4" aria-controls="d4" aria-selected="false" tabindex="-1" style="--stain: var(--stain-4)"><span>Маникюр и педикюр</span></button>
+        <button role="tab" id="s5" aria-controls="d5" aria-selected="false" tabindex="-1" style="--stain: var(--stain-3)"><span>Брови и ресницы</span></button>
+      </div>
+      <div class="card">
+        <section role="tabpanel" id="d1" aria-labelledby="s1"><h2>Стрижки</h2><p>Женские, мужские и детские. Праздничные причёски и укладки к событию.</p></section>
+        <section role="tabpanel" id="d2" aria-labelledby="s2"><h2>Окрашивание</h2><p>В один тон и сложное: мелирование, растяжка цвета, тонирование.</p></section>
+        <section role="tabpanel" id="d3" aria-labelledby="s3"><h2>Уход и наращивание</h2><p>Восстановление волос после окрашивания и наращивание длины.</p></section>
+        <section role="tabpanel" id="d4" aria-labelledby="s4"><h2>Маникюр и педикюр</h2><p>Классический и аппаратный, покрытие гель-лаком.</p></section>
+        <section role="tabpanel" id="d5" aria-labelledby="s5"><h2>Брови и ресницы</h2><p>Коррекция и окрашивание бровей, ламинирование, наращивание ресниц.</p></section>
+      </div>
+    </div>
+  </header>
+
+  <section class="section container" id="price" aria-labelledby="price-h">
+    <h2 id="price-h">Цены</h2>
+    <table class="price">
+      <thead><tr><th scope="col">Услуга</th><th scope="col">Стоимость</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Женская стрижка</th><td>от 2 200 до 2 900 ₽</td></tr>
+        <tr><th scope="row">Окрашивание</th><td class="tbc">уточняйте по телефону</td></tr>
+        <tr><th scope="row">Маникюр с покрытием</th><td class="tbc">уточняйте по телефону</td></tr>
+        <tr><th scope="row">Брови и ресницы</th><td class="tbc">уточняйте по телефону</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="section container statement" aria-label="Оценка в Google">
+    <p class="figure">4,8</p>
+    <div class="statement__body">
+      <p class="lead">Средняя оценка салона в Google по 49 отзывам.</p>
+      <p>Чаще всего клиенты пишут, что ходят сюда годами к одним и тем же мастерам, и что пока ждёшь, предлагают кофе или чай.</p>
+    </div>
+  </section>
+
+  <section class="section container visit" id="visit" aria-labelledby="visit-h">
+    <div>
+      <h2 id="visit-h">Как нас найти</h2>
+      <table class="price hours">
+        <tbody>
+          <tr><th scope="row">Адрес</th><td>Москва, Митинская улица, 10</td></tr>
+          <tr><th scope="row">Метро</th><td>Митино</td></tr>
+          <tr><th scope="row">Часы</th><td>Ежедневно с 10:00 до 21:00</td></tr>
+        </tbody>
+      </table>
+      <p><a class="link" href="https://yandex.ru/maps/?text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%9C%D0%B8%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%2010">Открыть на Яндекс Картах</a></p>
+    </div>
+
+    <div class="card card--book">
+      <p class="card__house">Атмосфера</p>
+      <h2>Запись</h2>
+      <p class="card__phone"><a href="tel:+79160017010">+7 916 001-70-10</a></p>
+      <p>Позвоните или напишите в сообщения группы ВКонтакте: подберём мастера и время.</p>
+      <div class="actions">
+        <a class="btn" href="tel:+79160017010">Позвонить</a>
+        <a class="link" href="https://vk.ru/salonatmosferamitino">Написать ВКонтакте</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot container">
+  <span>Салон-студия красоты «Атмосфера», Митинская ул., 10</span>
+  <span>Демо-сайт: <a class="link" href="https://t.me/DaMaS0N">_Damason_</a></span>
+</footer>
+
+<script>
+document.querySelectorAll('[data-rail]').forEach((rail) => {
+  const tabs = [...rail.querySelectorAll('[role="tab"]')];
+  const panels = tabs.map((t) => document.getElementById(t.getAttribute('aria-controls')));
+  const pick = (i, focus) => {
+    tabs.forEach((t, j) => { const on = i === j; t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1; panels[j].hidden = !on; });
+    if (focus) tabs[i].focus();
+  };
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => pick(i));
+    t.addEventListener('keydown', (e) => {
+      const d = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
+      if (d) { e.preventDefault(); pick((i + d + tabs.length) % tabs.length, true); }
+    });
+  });
+  pick(0);
+});
+</script>
+</body>
+</html>
