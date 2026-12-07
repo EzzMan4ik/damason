@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>_Damason_: боты, сайты, программы и визуалы</title>
+<meta name="description" content="Telegram-боты, сайты, программы для Windows, моды для Minecraft и монтаж роликов. Под ключ, от идеи до запуска.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wdth,wght@8..144,100..151,300..500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<nav class="nav" aria-label="Главное меню">
+  <a class="nav__mark" href="#top">_Damason_</a>
+  <div class="nav__links">
+    <a href="#work">Работы</a>
+    <a href="#services">Услуги</a>
+    <a class="btn btn--secondary" href="https://t.me/DaMaS0N" data-tg>Написать</a>
+  </div>
+</nav>
+
+<main id="top">
+  <header class="hero">
+    <div class="container hero__grid">
+      <div class="hero__text settle">
+        <h1>Боты, сайты, программы и визуалы</h1>
+        <p class="lead muted">Делаю под ключ: от идеи и дизайна до запуска.</p>
+        <div class="actions">
+          <a class="btn btn--primary" href="https://t.me/DaMaS0N" data-tg>Написать в Telegram</a>
+          <a class="btn btn--secondary" href="#work">Смотреть работы</a>
+        </div>
+      </div>
+
+      <div class="switch settle settle--late" data-switch>
+        <div class="seg" role="tablist" aria-label="Проекты">
+          <button role="tab" id="t1" aria-controls="p1" aria-selected="true">Мод для Minecraft</button>
+          <button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">Сервис аналитики</button>
+          <button role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">Программа</button>
+          <button role="tab" id="t4" aria-controls="p4" aria-selected="false" tabindex="-1">Монтаж</button>
+        </div>
+        <figure role="tabpanel" id="p1" aria-labelledby="t1">
+          <div class="stage"><img src="img/mc-possessed.jpg" width="1600" height="884" alt="Minecraft: игрок с косметикой «Possessed» — пентаграмма под ногами и тир над головой" fetchpriority="high"></div>
+          <figcaption>CursedVisuals, косметика в игре</figcaption>
+        </figure>
+        <figure role="tabpanel" id="p2" aria-labelledby="t2">
+          <div class="stage"><img src="img/ga-cover.jpg" width="1440" height="720" alt="Обложка GamerAnalyzer: сервис разбора матчей Dota 2 и CS 2" loading="lazy"></div>
+          <figcaption>GamerAnalyzer, обложка проекта</figcaption>
+        </figure>
+        <figure role="tabpanel" id="p3" aria-labelledby="t3">
+          <div class="stage"><img src="img/pv-tiles.jpg" width="1266" height="450" alt="Прога-Визуал: плитки разделов, нагрузка процессора и вызов Джарвиса" loading="lazy"></div>
+          <figcaption>Прога-Визуал, панель управления</figcaption>
+        </figure>
+        <figure role="tabpanel" id="p4" aria-labelledby="t4">
+          <div class="stage stage--tall">
+            <img src="media/01-bomba.jpg" width="540" height="960" alt="Кадр вертикального ролика с субтитрами" loading="lazy">
+            <img src="media/04-vaip.jpg" width="540" height="960" alt="Кадр второго ролика с субтитрами" loading="lazy">
+            <img src="media/08-dragonor.jpg" width="540" height="960" alt="Кадр третьего ролика с субтитрами" loading="lazy">
+          </div>
+          <figcaption>Вертикальные ролики из стримов</figcaption>
+        </figure>
+      </div>
+    </div>
+  </header>
+
+  <section class="section container" id="work" aria-labelledby="work-h">
+    <div class="section__head">
+      <h2 id="work-h">Пять проектов, сделанных с нуля</h2>
+    </div>
+    <ol class="work">
+      <li class="row row--lead">
+        <div class="row__text">
+          <span class="row__no">01</span>
+          <h3>CursedVisuals</h3>
+          <p class="row__kind">Визуальный мод для Minecraft 1.21</p>
+          <p>Интерфейс из «жидкого стекла» на своих шейдерах, меню модулей, HUD и косметика: мечи, тотемы, метки.</p>
+          <p class="row__stack">Java, GLSL, Fabric</p>
+        </div>
+        <figure class="shot"><img src="img/mc-tiers_world.jpg" width="1100" height="820" alt="Тиры игроков CursedVisuals, показанные прямо в мире" loading="lazy"></figure>
+      </li>
+      <li class="row">
+        <div class="row__text">
+          <span class="row__no">02</span>
+          <h3>@CursedVisualsBot</h3>
+          <p class="row__kind">Telegram-бот продаж и подписок</p>
+          <p>Пробный период, оплата в Telegram Stars, промокоды, рефералы и ключи, привязанные к компьютеру. Мод сам проверяет подписку.</p>
+          <p class="row__stack">Cloudflare Workers, D1, Telegram Bot API</p>
+          <p><a class="link" href="https://t.me/CursedVisualsBot">Открыть бота</a></p>
+        </div>
+        <figure class="shot"><img src="img/bot-license.jpg" width="1040" height="630" alt="Экран подписки CursedVisuals: ввод ключа и пробный период в Telegram" loading="lazy"></figure>
+      </li>
+      <li class="row">
+        <div class="row__text">
+          <span class="row__no">03</span>
+          <h3>GamerAnalyzer</h3>
+          <p class="row__kind">Разбор матчей Dota 2 и CS 2</p>
+          <p>Алгоритм находит ошибки игрока по статистике и записи матча и даёт план тренировок на неделю.</p>
+          <p class="row__stack">JavaScript, Supabase, WebAssembly</p>
+          <p><a class="link" href="https://analyz-gold.vercel.app/">Открыть сайт проекта</a></p>
+        </div>
+        <figure class="shot"><img src="img/ga-steps.jpg" width="1440" height="720" alt="Слайд GamerAnalyzer: четыре шага разбора матча" loading="lazy"></figure>
+      </li>
+      <li class="row">
+        <div class="row__text">
+          <span class="row__no">04</span>
+          <h3>Прога-Визуал</h3>
+          <p class="row__kind">Программа для Windows 11</p>
+          <p>Неоновый центр управления: свой «Пуск» с поиском, доски, панель задач, обои и десятки мелких функций.</p>
+          <p class="row__stack">Tauri 2, Rust, Next.js</p>
+        </div>
+        <figure class="shot"><img src="img/pv-tiles.jpg" width="1266" height="450" alt="Плитки разделов Прога-Визуал: доска, IELTS, школа, проводник, Джарвис" loading="lazy"></figure>
+      </li>
+      <li class="row">
+        <div class="row__text">
+          <span class="row__no">05</span>
+          <h3>ИИ-монтаж</h3>
+          <p class="row__kind">Короткие ролики из стримов</p>
+          <p>Нарезка, субтитры по словам через Whisper и сборка в Remotion: готовые видео для TikTok и Reels.</p>
+          <p class="row__stack">Whisper, Remotion, FFmpeg</p>
+        </div>
+        <div class="reels">
+          <video src="media/01-bomba.mp4" poster="media/01-bomba.jpg" controls preload="none" playsinline aria-label="Ролик 1"></video>
+          <video src="media/04-vaip.mp4" poster="media/04-vaip.jpg" controls preload="none" playsinline aria-label="Ролик 2"></video>
+          <video src="media/08-dragonor.mp4" poster="media/08-dragonor.jpg" controls preload="none" playsinline aria-label="Ролик 3"></video>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="section container" aria-labelledby="case-h">
+    <div class="section__head">
+      <h2 id="case-h">CursedVisuals изнутри</h2>
+      <p class="lead muted">Всё нарисовано с нуля: шейдеры, меню, иконки и анимации.</p>
+    </div>
+    <div class="sheet">
+      <figure class="s-a"><img src="img/mc-title_small.jpg" width="854" height="480" alt="Главное меню CursedVisuals" loading="lazy"><figcaption>Главное меню</figcaption></figure>
+      <figure class="s-b"><img src="img/mc-glowhand_ingame.jpg" width="770" height="681" alt="Меч в руке от первого лица" loading="lazy"><figcaption>Меч от первого лица</figcaption></figure>
+      <figure class="s-c"><img src="img/mc-winstreak.jpg" width="720" height="280" alt="Счётчик побед подряд: 12, лучший результат 12" loading="lazy"><figcaption>Счётчик побед подряд</figcaption></figure>
+      <figure class="s-d"><img src="img/mc-sheet.jpg" width="1000" height="420" alt="Набор мечей и тотемов в пиксель-арте" loading="lazy"><figcaption>Мечи и тотемы</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="section container" id="services" aria-labelledby="services-h">
+    <div class="section__head">
+      <h2 id="services-h">Что могу сделать для вас</h2>
+    </div>
+    <ul class="services">
+      <li><h3>Telegram-боты</h3><p>Запись клиентов, магазины, ИИ-консультанты и рассылки.</p></li>
+      <li><h3>Сайты</h3><p>Лендинги и визитки, которые не выглядят как шаблон.</p></li>
+      <li><h3>Программы</h3><p>Утилиты для Windows и веб-сервисы с базой данных.</p></li>
+      <li><h3>Minecraft</h3><p>Плагины, моды, меню, косметика и визуалы для серверов.</p></li>
+      <li><h3>Монтаж</h3><p>Вертикальные ролики с субтитрами из стримов и видео.</p></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="close container" id="contact">
+  <div class="letter">
+    <div class="letter__body">
+      <h2>Расскажите, что нужно сделать</h2>
+      <p class="lead muted">Опишите задачу в паре предложений, а я пришлю план и цену.</p>
+      <div class="actions"><a class="btn btn--primary" href="https://t.me/DaMaS0N" data-tg>Написать в Telegram</a></div>
+    </div>
+    <div class="letter__sign">
+      <p>Telegram: <a class="link" href="https://t.me/DaMaS0N">@DaMaS0N</a></p>
+      <p>_Damason_, декабрь 2026</p>
+    </div>
+  </div>
+  <div class="foot"><span>Все работы на странице сделаны мной.</span><a class="link" href="#top">Наверх</a></div>
+</footer>
+
+<script>
+document.querySelectorAll('[data-switch]').forEach((sw) => {
+  const tabs = [...sw.querySelectorAll('[role="tab"]')];
+  const panels = tabs.map((t) => document.getElementById(t.getAttribute('aria-controls')));
+  const pick = (i, focus) => {
+    tabs.forEach((t, j) => { const on = i === j; t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1; panels[j].hidden = !on; });
+    if (focus) tabs[i].focus();
+  };
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => pick(i));
+    t.addEventListener('keydown', (e) => {
+      const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+      if (d) { e.preventDefault(); pick((i + d + tabs.length) % tabs.length, true); }
+    });
+  });
+  pick(0);
+});
+</script>
+</body>
+</html>
